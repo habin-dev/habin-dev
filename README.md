@@ -16,7 +16,7 @@ I build with Spring Boot and JPA, and I actively bring AI into both products (Vi
 ---
 
 ### 🏢 Activities
-- <a href="https://sku-sku.com">**LIKELION (멋쟁이사자처럼 성결대)**</a> | 14th 아기사자(BACKEND) | 2026.03 ~ Current
+- <a href="https://sku-sku.com">**LIKELION (멋쟁이사자처럼 성결대)**</a> | 14th 아기사자(BACKEND) | 2026.03 ~ 2026.11
 
 <!-- SQLD 합격 후 아래 주석을 풀고 날짜를 채우세요
 ### 🪪 Certificates
